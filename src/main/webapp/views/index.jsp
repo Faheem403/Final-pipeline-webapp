@@ -67,6 +67,6 @@
   <p>Visit our website: <a href="https://snifferitlearning.com" target="_blank">sniffer.com</a></p>
   <p>Contact us at: <a href="mailto:snifferlearning@gmail.com">support@sniffer.com</a></p>
 </section>
-<footer>© 2025 Telusko Learning | All Rights Reserved</footer>
+<footer>© 2025 Sniffer Learning Academy | All Rights Reserved</footer>
 </body>
 </html>
